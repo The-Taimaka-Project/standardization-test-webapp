@@ -16,20 +16,20 @@
     "dev:load-odk": "tsx scripts/load-dev-odk-creds.ts"
   },
   "dependencies": {
-    "@auth/drizzle-adapter": "^1.7.4",
+    "@auth/drizzle-adapter": "^1.11.3",
     "bcryptjs": "^2.4.3",
     "clsx": "^2.1.1",
     "dotenv": "^16.4.7",
-    "drizzle-orm": "^0.36.4",
+    "drizzle-orm": "^0.45.4",
     "lucide-react": "^0.468.0",
-    "next": "^15.1.2",
-    "next-auth": "5.0.0-beta.25",
+    "next": "^15.5.31",
+    "next-auth": "5.0.0-beta.32",
     "pg": "^8.13.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "resend": "^4.0.1",
     "tailwind-merge": "^2.5.5",
-    "zod": "^3.24.1"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
@@ -40,10 +40,17 @@
     "autoprefixer": "^10.4.20",
     "drizzle-kit": "^0.29.1",
     "exceljs": "^4.4.0",
-    "postcss": "^8.4.49",
+    "postcss": "^8.5.35",
     "tailwindcss": "^3.4.17",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2",
-    "vitest": "^2.1.8"
+    "vitest": "^3.2.7"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "^8.5.35"
+    },
+    "tinypool": "^2.1.2",
+    "unzipper": "^0.12.5"
   }
 }
